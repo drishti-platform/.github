@@ -1,6 +1,5 @@
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drishti-platform/drishti-platform/main/brand/drishti_logo-on-dark.svg"><img src="https://raw.githubusercontent.com/drishti-platform/drishti-platform/main/brand/drishti_logo-on-light.svg" alt="Drishti" width="160"></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drishti-platform/.github/main/profile/brand/lockup-on-dark.svg"><img src="https://raw.githubusercontent.com/drishti-platform/.github/main/profile/brand/lockup-on-light.svg" alt="Drishti: Any data. Any domain. One grammar." width="420"></picture></p>
 
-<h3 align="center">Any data. Any domain. One grammar.</h3>
 
 **Live, explainable analytics on the data you already have.** Drishti connects to data where it lives, keeps it in one lake,
 aggregates it on demand for any scope and explains every figure: where it came from, how it was calculated and why it moved. Screens
