@@ -41,7 +41,7 @@ a module.
 
 ### Modules
 
-Business modules that any application adds or removes at run time. Each is a `.dmod` package with its own version, a README,
+Business modules that any application installs alongside its own. Each is a `.dmod` package with its own version, a README,
 GUIDE and DATA_GUIDE (the Delta tables it needs) and its list of commands. Modules use the framework; the framework never depends
 on them.
 
