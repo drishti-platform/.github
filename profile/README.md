@@ -1,4 +1,4 @@
-<p align="center"><img src="https://raw.githubusercontent.com/drishti-platform/drishti-platform/main/brand/drishti-logo.png" alt="Drishti" width="420"></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/drishti-platform/drishti-platform/main/brand/drishti_logo-on-dark.svg"><img src="https://raw.githubusercontent.com/drishti-platform/drishti-platform/main/brand/drishti_logo-on-light.svg" alt="Drishti" width="160"></picture></p>
 
 <h3 align="center">Any data. Any domain. One grammar.</h3>
 
