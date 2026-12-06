@@ -39,6 +39,16 @@ a module.
 | [**Drishti Genomics**](https://github.com/drishti-platform/drishti-genomics) | variants, genes, samples and cohorts, the cohort showcase and the protein workbench, on the framework |
 | [**Drishti GenUI**](https://github.com/drishti-platform/drishti-genui-sample) | the sample application for generative UI: ask a question, an agent writes a Sutra, and the page paints a live dashboard |
 
+### Modules
+
+Business modules that any application adds or removes at run time. Each is a `.dmod` package with its own version, a README,
+GUIDE and DATA_GUIDE (the Delta tables it needs) and its list of commands. Modules use the framework; the framework never depends
+on them.
+
+| Repository | What it is |
+|---|---|
+| [**Drishti Modules**](https://github.com/drishti-platform/drishti-modules) | the module catalogue: geography, energy markets, IT operations, retail, climate, supply chain, workforce, public finance, healthcare (clinical trials, hospital and lab operations, public health), insurance, and finance and financial crime in progress |
+
 ### Current release
 
 | Release | Tools | Rachana | Lake | Elements | Engine | Risk | Drishti |
