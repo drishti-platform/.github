@@ -34,6 +34,7 @@ release are in the index repository's `COMPATIBILITY.md`. The repositories are p
 | [**Drishti Lake**](https://github.com/drishti-platform/drishti-lake) | one storage API over Delta, Iceberg, files and memory, with a parity test kit |
 | [**Drishti Tools**](https://github.com/drishti-platform/drishti-tools) | shared, domain-free Java utilities |
 | [**Drishti Engine**](https://github.com/drishti-platform/drishti-engine) | the engine API, the engine kit and a reference host: engines by contract |
+| [**Drishti API**](https://github.com/drishti-platform/drishti-api) | *in preparation for i10:* how to extend Drishti in one place (module API, engine API and kit, Python client); becomes API 1.0 and absorbs Drishti Engine |
 | [**Drishti Engines**](https://github.com/drishti-platform/drishti-engines) | the first-party platform engines: capacity, genomics workbench, indicators, query and Python |
 | [**Drishti Risk**](https://github.com/drishti-platform/drishti-risk) | market and counterparty credit risk as engines (VaR, expected shortfall, exposure, FRTB-SA, SIMM), one JAR for any host |
 | [**Drishti AI**](https://github.com/drishti-platform/drishti-ai) | *design.* Model providers, guards, the MCP client and tool packs in one optional product; extraction from the kernel is planned in i10 |
