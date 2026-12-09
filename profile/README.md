@@ -13,7 +13,7 @@ a module.
 - **New on Windows?** `START_HERE_WINDOWS.pdf` at the top of the source zip: seven plain steps.
 - **Everything in one download:** [Releases of the index repository](https://github.com/drishti-platform/drishti-platform/releases) →
   `drishti-platform-<release>-source.zip` (every product at its release tag, `build_all.py`, checksums) and `pom.xml`.
-- **With git:** `python clone_all.py --release i9d --parent <folder>` from [drishti-platform](https://github.com/drishti-platform/drishti-platform).
+- **With git:** `python clone_all.py --release i9f --parent <folder>` from [drishti-platform](https://github.com/drishti-platform/drishti-platform).
 - **Build everything in order:** `mvn` in the parent folder (the platform `pom.xml`), or `python build_all.py`. JDK 21 and Python 3.10+.
 
 ### The products
@@ -28,6 +28,7 @@ a module.
 | [**Drishti Engine**](https://github.com/drishti-platform/drishti-engine) | the engine API and kit: engines by contract, proven with a JDK only, and the delivery a host shares |
 | [**Drishti Engines**](https://github.com/drishti-platform/drishti-engines) | the platform engines: capacity, genomics workbench, indicators, query and Python |
 | [**Drishti Risk**](https://github.com/drishti-platform/drishti-risk) | market and counterparty risk as engines, one JAR for any host, each figure explained |
+| [**Drishti AI**](https://github.com/drishti-platform/drishti-ai) | *design; extraction planned in i10.* All AI and MCP in one optional product: model providers, guards, the MCP client and Drishti tool packs, the eval harness; used by Drishti, Rūpaka and GenUI |
 | [**drishti-platform**](https://github.com/drishti-platform/drishti-platform) | the index: compatibility table, clone and build scripts, source bundles |
 
 ### Applications
@@ -36,6 +37,7 @@ a module.
 |---|---|
 | [**Drishti Banking**](https://github.com/drishti-platform/drishti-banking) | the banking application: market risk (VaR, expected shortfall, FRTB SA, SIMM), counterparty exposure and the trading-system source modules (Endur, Calypso, Murex, WSS, SwapOne, ICI) |
 | [**Drishti Genomics**](https://github.com/drishti-platform/drishti-genomics) | variants, genes, samples and cohorts, the cohort showcase and the protein workbench, on the framework |
+| [**Drishti Rūpaka**](https://github.com/drishti-platform/drishti-rupaka) | *design; build planned in i10.* BI and GenBI on Sutra: describe a dashboard in words or design it on one canvas, computed on the server for very large data, with your own Python and Java functions; a module for any Drishti user and a standalone application |
 | [**Drishti GenUI**](https://github.com/drishti-platform/drishti-genui-sample) | the sample application for generative UI: ask a question, an agent writes a Sutra, and the page paints a live dashboard |
 
 ### Modules
@@ -52,8 +54,8 @@ on them.
 
 | Release | Tools | Rachana | Lake | Elements | Engine | Risk | Drishti |
 |---|---|---|---|---|---|---|---|
-| **i9d** | 1.1.0 | 1.5.0 | 0.9.3 | 3.6.0 | 0.1.3 | 0.2.3 | `v2.9.11.i_9d` |
+| **i9f** | 1.1.0 | 1.6.1 | 0.9.4 | 3.8.0 | 0.1.3 | 0.2.4 | `v2.9.11.i_9f` |
 
-Separately: **Drishti GenUI 1.1.0**, the [sample application](https://github.com/drishti-platform/drishti-genui-sample) for generative UI.
+Applications on i9f: **Drishti Banking 1.0.0** (with Drishti Risk 0.2.4) and **Drishti Genomics 0.1.1**. Separately: **Drishti GenUI 1.2.1**, the [sample application](https://github.com/drishti-platform/drishti-genui-sample) for generative UI.
 
 <sub>Proprietary software. © 2026 Ashutosh Sinha. All rights reserved.</sub>
