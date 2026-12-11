@@ -11,13 +11,13 @@ and why it moved. What makes it different:
 
 ### Get started
 
-The current release is **i9f**. Clone every product at its release tag and build:
+The current release is **i10a**, the structure release. Clone every product at its release tag and build:
 
 ```bash
 git clone https://github.com/drishti-platform/drishti-platform.git
 cd drishti-platform
-python clone_all.py --release i9f --parent <folder>     # every product at its i9f tag
-python build_all.py --release i9f --parent <folder>     # builds them in order
+python clone_all.py --release i10a --parent <folder>    # every product at its i10a tag
+python build_all.py --release i10a --parent <folder>    # builds them in order
 ```
 
 Requirements: JDK 21 and Python 3.10 or newer; no Maven install is needed (each repository carries its wrapper). `clone_all.py` also takes
@@ -33,11 +33,11 @@ release are in the index repository's `COMPATIBILITY.md`. The repositories are p
 | [**Drishti Elements**](https://github.com/drishti-platform/drishti-elements) | plain JavaScript libraries for data-heavy screens: grid with pivot, charts, maps, inputs, live updates, the Sutra painter |
 | [**Drishti Lake**](https://github.com/drishti-platform/drishti-lake) | one storage API over Delta, Iceberg, files and memory, with a parity test kit |
 | [**Drishti Tools**](https://github.com/drishti-platform/drishti-tools) | shared, domain-free Java utilities |
-| [**Drishti Engine**](https://github.com/drishti-platform/drishti-engine) | the engine API, the engine kit and a reference host: engines by contract |
-| [**Drishti API**](https://github.com/drishti-platform/drishti-api) | *in preparation for i10:* how to extend Drishti in one place (module API, engine API and kit, Python client); becomes API 1.0 and absorbs Drishti Engine |
-| [**Drishti Engines**](https://github.com/drishti-platform/drishti-engines) | the first-party platform engines: capacity, genomics workbench, indicators, query and Python |
+| [**Drishti Engine**](https://github.com/drishti-platform/drishti-engine) | the engine API and kit up to i9f; from i10 it lives in Drishti API (this repository is kept for i9f and earlier) |
+| [**Drishti API**](https://github.com/drishti-platform/drishti-api) | how to extend Drishti in one place: the module API, the engine API and kit, the HTTP surface and the Python client (0.9.0; API 1.0 follows) |
+| [**Drishti Platform Engines**](https://github.com/drishti-platform/drishti-platform-engines) | the first-party platform engines: capacity, genomics workbench, indicators, query and Python |
 | [**Drishti Risk**](https://github.com/drishti-platform/drishti-risk) | market and counterparty credit risk as engines (VaR, expected shortfall, exposure, FRTB-SA, SIMM), one JAR for any host |
-| [**Drishti AI**](https://github.com/drishti-platform/drishti-ai) | *design.* Model providers, guards, the MCP client and tool packs in one optional product; extraction from the kernel is planned in i10 |
+| [**Drishti AI**](https://github.com/drishti-platform/drishti-ai) | model providers, guards, the MCP client and tool packs in one optional add-on, outside the kernel since i10a |
 | [**drishti-platform**](https://github.com/drishti-platform/drishti-platform) | the index: compatibility table, clone and build scripts, source bundles |
 
 ### Applications
@@ -47,7 +47,7 @@ release are in the index repository's `COMPATIBILITY.md`. The repositories are p
 | [**Drishti Banking**](https://github.com/drishti-platform/drishti-banking) | market and counterparty risk and the trading-system source modules, on the framework with Drishti Risk |
 | [**Drishti Genomics**](https://github.com/drishti-platform/drishti-genomics) | variants, genes, samples and cohorts, built on the framework's Module SDK alone |
 | [**Drishti GenUI sample**](https://github.com/drishti-platform/drishti-genui-sample) | a standalone FastAPI application: ask a question, an agent writes a Sutra, the page paints a live dashboard |
-| [**Drishti Rūpaka**](https://github.com/drishti-platform/drishti-rupaka) | *design.* BI and GenBI on Sutra, as a module and as a standalone application; build planned in i10 |
+| [**Drishti Rūpaka**](https://github.com/drishti-platform/drishti-rupaka) | BI and GenBI on Sutra, installed as a module; the Analytics engine computes on the server |
 
 ### Modules
 
@@ -57,14 +57,17 @@ module's README says which. Modules use the framework; the framework never depen
 
 ### Current release
 
-| Release | Tools | Rachana | Lake | Elements | Engine | Drishti |
-|---|---|---|---|---|---|---|
-| **i9f** (2026-12-09) | 1.1.0 | 1.6.1 | 0.9.4 | 3.8.0 | 0.1.3 | `v2.9.11.i_9f` |
+| Release | Tools | Rachana | Lake | Elements | API | AI | Platform engines | Drishti |
+|---|---|---|---|---|---|---|---|---|
+| **i10a** (2026-12-11) | 1.2.0 | 1.7.0 | 0.9.5 | 3.8.1 | 0.9.0 | 0.9.0 | 0.2.0 | `v2.9.11.i_10a` |
 
-Applications on i9f: **Drishti Banking 1.0.0** (requires Drishti Risk 0.2.4) and **Drishti Genomics 0.1.1**. GenUI sample: **1.2.1**.
+Applications on i10a: **Drishti Banking 1.1.0** (requires Drishti Risk 0.2.5), **Drishti Rūpaka 0.9.0**, **Drishti Genomics 0.1.2**.
+GenUI sample: **1.2.2**. The [i10a release](https://github.com/drishti-platform/drishti-platform/releases/tag/i10a) carries source bundles
+and a Windows wheel pack. Group ids and packages are now `com.ash.drishtiplatform.<product>`.
 
 ### What's next
 
-i10 plans Drishti Analytics, Rūpaka and API 1.0, and takes Drishti AI out of the kernel into its own product.
+i10b brings the analytics function work: report folding into Sutra, linked and live pages, large-data charts, models over outside
+data, and the Simple and Simple Dark themes. API 1.0 follows.
 
 <sub>Proprietary software. © 2026 Ashutosh Sinha. All rights reserved.</sub>
