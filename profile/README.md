@@ -11,13 +11,13 @@ and why it moved. What makes it different:
 
 ### Get started
 
-The current release is **i10a**, the structure release. Clone every product at its release tag and build:
+The current release is **i10b**, the function release. Clone every product at its release tag and build:
 
 ```bash
 git clone https://github.com/drishti-platform/drishti-platform.git
 cd drishti-platform
-python clone_all.py --release i10a --parent <folder>    # every product at its i10a tag
-python build_all.py --release i10a --parent <folder>    # builds them in order
+python clone_all.py --release i10b --parent <folder>    # every product at its i10b tag
+python build_all.py --release i10b --parent <folder>    # builds them in order
 ```
 
 Requirements: JDK 21 and Python 3.10 or newer; no Maven install is needed (each repository carries its wrapper). `clone_all.py` also takes
@@ -34,7 +34,7 @@ release are in the index repository's `COMPATIBILITY.md`. The repositories are p
 | [**Drishti Lake**](https://github.com/drishti-platform/drishti-lake) | one storage API over Delta, Iceberg, files and memory, with a parity test kit |
 | [**Drishti Tools**](https://github.com/drishti-platform/drishti-tools) | shared, domain-free Java utilities |
 | [**Drishti Engine**](https://github.com/drishti-platform/drishti-engine) | the engine API and kit up to i9f; from i10 it lives in Drishti API (this repository is kept for i9f and earlier) |
-| [**Drishti API**](https://github.com/drishti-platform/drishti-api) | how to extend Drishti in one place: the module API, the engine API and kit, the HTTP surface and the Python client (0.9.0; API 1.0 follows) |
+| [**Drishti API**](https://github.com/drishti-platform/drishti-api) | how to extend Drishti in one place: the module API, the engine API and kit, the HTTP surface and the Python client (0.10.0; API 1.0 follows) |
 | [**Drishti Platform Engines**](https://github.com/drishti-platform/drishti-platform-engines) | the first-party platform engines: capacity, genomics workbench, indicators, query and Python |
 | [**Drishti Risk**](https://github.com/drishti-platform/drishti-risk) | market and counterparty credit risk as engines (VaR, expected shortfall, exposure, FRTB-SA, SIMM), one JAR for any host |
 | [**Drishti AI**](https://github.com/drishti-platform/drishti-ai) | model providers, guards, the MCP client and tool packs in one optional add-on, outside the kernel since i10a |
@@ -59,15 +59,20 @@ module's README says which. Modules use the framework; the framework never depen
 
 | Release | Tools | Rachana | Lake | Elements | API | AI | Platform engines | Drishti |
 |---|---|---|---|---|---|---|---|---|
-| **i10a** (2026-12-11) | 1.2.0 | 1.7.0 | 0.9.5 | 3.8.1 | 0.9.0 | 0.9.0 | 0.2.0 | `v2.9.11.i_10a` |
+| **i10b** (2026-12-13) | 1.2.0 | 1.8.0 | 0.9.6 | 4.0.1 | 0.10.0 | 0.9.0 | 0.3.0 | `v2.9.11.i_10b` |
+| i10a (2026-12-11) | 1.2.0 | 1.7.0 | 0.9.5 | 3.8.1 | 0.9.0 | 0.9.0 | 0.2.0 | `v2.9.11.i_10a` |
 
-Applications on i10a: **Drishti Banking 1.1.0** (requires Drishti Risk 0.2.5), **Drishti Rūpaka 0.9.0**, **Drishti Genomics 0.1.2**.
-GenUI sample: **1.2.2**. The [i10a release](https://github.com/drishti-platform/drishti-platform/releases/tag/i10a) carries source bundles
-and a Windows wheel pack. Group ids and packages are now `com.ash.drishtiplatform.<product>`.
+Applications on i10b: **Drishti Banking 1.2.0** (requires Drishti Risk 0.2.6), **Drishti Rūpaka 0.10.0**, **Drishti Genomics 0.1.3**.
+GenUI sample: **1.3.0**. The [i10b release](https://github.com/drishti-platform/drishti-platform/releases/tag/i10b) carries source bundles.
+Preview: [**Drishti Math 0.1.0**](https://github.com/drishti-platform/drishti-math), not yet used by any product.
+
+i10b brings the analytics function work: Rūpaka reports and the Studio on Sutra (the Sutra painter on report pages is a preview
+behind a setting), linked and live pages, Elements 4.0 with the old library names removed, and one launch order for every setting
+(command line, then environment, then settings file, then default).
 
 ### What's next
 
-i10b brings the analytics function work: report folding into Sutra, linked and live pages, large-data charts, models over outside
-data, and the Simple and Simple Dark themes. API 1.0 follows.
+i11 is the breaking release: the Sutra painter becomes the only report painter, BI names are settled, the console runs on the
+published client, and API 1.0 is declared. The native maths module grows from the Drishti Math preview.
 
 <sub>Proprietary software. © 2026 Ashutosh Sinha. All rights reserved.</sub>
