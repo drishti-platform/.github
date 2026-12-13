@@ -60,17 +60,17 @@ module's README says which. Modules use the framework; the framework never depen
 
 | Release | Tools | Rachana | Lake | Elements | API | AI | Platform engines | Drishti |
 |---|---|---|---|---|---|---|---|---|
-| **[i10b](https://github.com/drishti-platform/drishti-platform/releases/tag/i10b)** (2026-12-13) | 1.2.0 | 1.8.0 | 0.9.6 | 4.0.1 | 0.10.0 | 0.9.0 | 0.3.0 | `v2.9.11.i_10b` |
+| **[i10b.1](https://github.com/drishti-platform/drishti-platform/releases/tag/i10b.1)** (2026-12-13) | 1.2.0 | 1.8.0 | 0.9.6 | 4.0.1 | 0.10.0 | 0.9.0 | 0.3.0 | `v2.9.11.i_10b` + docs |
+| [i10b](https://github.com/drishti-platform/drishti-platform/releases/tag/i10b) (2026-12-13) | 1.2.0 | 1.8.0 | 0.9.6 | 4.0.1 | 0.10.0 | 0.9.0 | 0.3.0 | `v2.9.11.i_10b` |
 | [i10a](https://github.com/drishti-platform/drishti-platform/releases/tag/i10a) (2026-12-11) | 1.2.0 | 1.7.0 | 0.9.5 | 3.8.1 | 0.9.0 | 0.9.0 | 0.2.0 | `v2.9.11.i_10a` |
 | [i9f](https://github.com/drishti-platform/drishti-platform/releases/tag/i9f) (2026-12-09) | 1.1.0 | 1.6.1 | 0.9.4 | 3.8.0 | Engine 0.1.3 | — | — | `v2.9.11.i_9f` |
 | [i9e](https://github.com/drishti-platform/drishti-platform/releases/tag/i9e) (2026-12-06) | 1.1.0 | 1.5.0 | 0.9.4 | 3.6.0 | Engine 0.1.3 | — | — | `v2.9.11.i_9e` |
-| [i9d](https://github.com/drishti-platform/drishti-platform/releases/tag/i9d) (2026-12-05) | 1.1.0 | 1.5.0 | 0.9.3 | 3.6.0 | Engine 0.1.3 | — | — | `v2.9.11.i_9d` |
 
 Before i10a the extension API was Drishti Engine, and AI and the platform engines were part of the framework. Every release is in the
 index repository's `COMPATIBILITY.md`.
 
 Applications on i10b: **Drishti Banking 1.2.1** (requires Drishti Risk 0.2.6), **Drishti Rūpaka 0.10.0**, **Drishti Genomics 0.1.3**.
-GenUI sample: **1.3.0**. The [i10b release](https://github.com/drishti-platform/drishti-platform/releases/tag/i10b) carries source bundles.
+GenUI sample: **1.3.0**. The [i10b.1 release](https://github.com/drishti-platform/drishti-platform/releases/tag/i10b.1) carries source bundles: the i10b code with the documentation corrections of 2026-12-13, Banking 1.2.1 and the publications.
 Preview: [**Drishti Math 0.1.0**](https://github.com/drishti-platform/drishti-math), not yet used by any product.
 
 i10b brings the analytics function work: Rūpaka reports and the Studio on Sutra (the Sutra painter on report pages is a preview
