@@ -68,7 +68,7 @@ module's README says which. Modules use the framework; the framework never depen
 Before i10a the extension API was Drishti Engine, and AI and the platform engines were part of the framework. Every release is in the
 index repository's `COMPATIBILITY.md`.
 
-Applications on i10b: **Drishti Banking 1.2.0** (requires Drishti Risk 0.2.6), **Drishti Rūpaka 0.10.0**, **Drishti Genomics 0.1.3**.
+Applications on i10b: **Drishti Banking 1.2.1** (requires Drishti Risk 0.2.6), **Drishti Rūpaka 0.10.0**, **Drishti Genomics 0.1.3**.
 GenUI sample: **1.3.0**. The [i10b release](https://github.com/drishti-platform/drishti-platform/releases/tag/i10b) carries source bundles.
 Preview: [**Drishti Math 0.1.0**](https://github.com/drishti-platform/drishti-math), not yet used by any product.
 
