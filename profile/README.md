@@ -59,11 +59,11 @@ module's README says which. Modules use the framework; the framework never depen
 
 | Release | Tools | Rachana | Lake | Elements | API | AI | Platform engines | Drishti |
 |---|---|---|---|---|---|---|---|---|
-| **i10b** (2026-12-13) | 1.2.0 | 1.8.0 | 0.9.6 | 4.0.1 | 0.10.0 | 0.9.0 | 0.3.0 | `v2.9.11.i_10b` |
-| i10a (2026-12-11) | 1.2.0 | 1.7.0 | 0.9.5 | 3.8.1 | 0.9.0 | 0.9.0 | 0.2.0 | `v2.9.11.i_10a` |
-| i9f (2026-12-09) | 1.1.0 | 1.6.1 | 0.9.4 | 3.8.0 | Engine 0.1.3 | — | — | `v2.9.11.i_9f` |
-| i9e (2026-12-06) | 1.1.0 | 1.5.0 | 0.9.4 | 3.6.0 | Engine 0.1.3 | — | — | `v2.9.11.i_9e` |
-| i9d (2026-12-05) | 1.1.0 | 1.5.0 | 0.9.3 | 3.6.0 | Engine 0.1.3 | — | — | `v2.9.11.i_9d` |
+| **[i10b](https://github.com/drishti-platform/drishti-platform/releases/tag/i10b)** (2026-12-13) | 1.2.0 | 1.8.0 | 0.9.6 | 4.0.1 | 0.10.0 | 0.9.0 | 0.3.0 | `v2.9.11.i_10b` |
+| [i10a](https://github.com/drishti-platform/drishti-platform/releases/tag/i10a) (2026-12-11) | 1.2.0 | 1.7.0 | 0.9.5 | 3.8.1 | 0.9.0 | 0.9.0 | 0.2.0 | `v2.9.11.i_10a` |
+| [i9f](https://github.com/drishti-platform/drishti-platform/releases/tag/i9f) (2026-12-09) | 1.1.0 | 1.6.1 | 0.9.4 | 3.8.0 | Engine 0.1.3 | — | — | `v2.9.11.i_9f` |
+| [i9e](https://github.com/drishti-platform/drishti-platform/releases/tag/i9e) (2026-12-06) | 1.1.0 | 1.5.0 | 0.9.4 | 3.6.0 | Engine 0.1.3 | — | — | `v2.9.11.i_9e` |
+| [i9d](https://github.com/drishti-platform/drishti-platform/releases/tag/i9d) (2026-12-05) | 1.1.0 | 1.5.0 | 0.9.3 | 3.6.0 | Engine 0.1.3 | — | — | `v2.9.11.i_9d` |
 
 Before i10a the extension API was Drishti Engine, and AI and the platform engines were part of the framework. Every release is in the
 index repository's `COMPATIBILITY.md`.
