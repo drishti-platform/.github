@@ -39,6 +39,7 @@ release are in the index repository's `COMPATIBILITY.md`. The repositories are p
 | [**Drishti Risk**](https://github.com/drishti-platform/drishti-risk) | market and counterparty credit risk as engines (VaR, expected shortfall, exposure, FRTB-SA, SIMM), one JAR for any host |
 | [**Drishti AI**](https://github.com/drishti-platform/drishti-ai) | model providers, guards, the MCP client and tool packs in one optional add-on, outside the kernel since i10a |
 | [**drishti-platform**](https://github.com/drishti-platform/drishti-platform) | the index: compatibility table, clone and build scripts, source bundles |
+| [**Drishti Publications**](https://github.com/drishti-platform/drishti-publication) | decks (PowerPoint and PDF) for the platform and every product, the Medium article and the LinkedIn post, each built from a script with every figure checked |
 
 ### Applications
 
