@@ -62,7 +62,9 @@ module's README says which. Modules use the framework; the framework never depen
 
 | Release | Tools | Rachana | Lake | Elements | Math | API | AI | Platform engines | Drishti |
 |---|---|---|---|---|---|---|---|---|---|
-| **[i11.2](https://github.com/drishti-platform/drishti-platform/releases/tag/i11.2)** (2026-12-16) | 1.2.0 | 1.9.0 | 0.10.0 | 4.1.0 | 0.2.0 | 0.11.0 | 0.9.1 | 0.4.0 | `v2.9.11.i_11.2` |
+| **[i12](https://github.com/drishti-platform/drishti-platform/releases/tag/i12)** (2026-12-20) | 1.3.0 | 1.10.0 | 0.11.0 | 4.2.0 | 0.3.0 | 1.0.0 | 0.10.0 | 0.5.0 | `v2.9.11.i_12` |
+| [i11.3](https://github.com/drishti-platform/drishti-platform/releases/tag/i11.3) (2026-12-17) | 1.2.0 | 1.9.0 | 0.10.0 | 4.1.0 | 0.2.0 | 0.11.0 | 0.9.1 | 0.4.0 | `v2.9.11.i_11.3` |
+| [i11.2](https://github.com/drishti-platform/drishti-platform/releases/tag/i11.2) (2026-12-16) | 1.2.0 | 1.9.0 | 0.10.0 | 4.1.0 | 0.2.0 | 0.11.0 | 0.9.1 | 0.4.0 | `v2.9.11.i_11.2` |
 | [i11.1](https://github.com/drishti-platform/drishti-platform/releases/tag/i11.1) (2026-12-16) | 1.2.0 | 1.9.0 | 0.10.0 | 4.1.0 | 0.2.0 | 0.11.0 | 0.9.1 | 0.4.0 | `v2.9.11.i_11.1` |
 | [i11](https://github.com/drishti-platform/drishti-platform/releases/tag/i11) (2026-12-16) | 1.2.0 | 1.9.0 | 0.10.0 | 4.1.0 | 0.2.0 | 0.11.0 | 0.9.1 | 0.4.0 | `v2.9.11.i_11` |
 | [i10b.2](https://github.com/drishti-platform/drishti-platform/releases/tag/i10b.2) (2026-12-13) | 1.2.0 | 1.8.0 | 0.9.6 | 4.0.1 | — | 0.10.0 | 0.9.0 | 0.3.0 | `v2.9.11.i_10b` + docs |
@@ -71,9 +73,12 @@ module's README says which. Modules use the framework; the framework never depen
 Math joined the release train in i11. Before i10a the extension API was Drishti Engine, and AI and the platform engines were part of the
 framework. Every release, including the ones not shown here, is in the index repository's `COMPATIBILITY.md`.
 
-Applications on i11: **Drishti Banking 1.3.1** (requires Drishti Risk 0.3.0), **Drishti Rūpaka 0.11.0**, **Drishti Genomics 0.1.4**.
-GenUI sample: **1.4.0**.
+Applications on i12: **Drishti Banking 1.5.0** (requires Drishti Risk 0.5.0), **Drishti Rūpaka 0.12.0**, **Drishti Genomics 0.2.0**.
+GenUI sample: **1.5.0**.
 
+- **i12:** Java 25 only; hot memory for the VaR and exposure books in use; Parquet into and out of the lake; the Drishti API 1.0 with its
+  Python SDK; Drishti Math 0.3.0. Known limitations are listed on the [i12 release page](https://github.com/drishti-platform/drishti-platform/releases/tag/i12).
+- **i11.3:** ISDA SIMM removed from the platform; Banking 1.4.0.
 - **i11.2:** the VaR and ES cards carry one row of actions (What if, Explain, Playground, Scenario matrix, Download XLSX; Banking 1.3.1),
   Explain panel links are underlined, and "How this view was built" opens a read-only view of the Sutra.
 - **i11.1:** the command line on the phone top bar.
@@ -82,7 +87,7 @@ GenUI sample: **1.4.0**.
 
 ### What's next
 
-i12 works on the screens and the Sutra, the API 1.0 with its Python SDK, and storage: Apache Iceberg first, then the other stores to the
-same standard as Delta, each with its own guide. Its versions appear in the index repository's `COMPATIBILITY.md` when it is released.
+i13 works on access to large VaR books (a background job that prepares the dates every day), one live connection per
+person, and the fixes listed under the i12 known limitations. Its versions appear in the index repository's `COMPATIBILITY.md` when it is released.
 
 <sub>Proprietary software. © 2026 Ashutosh Sinha. All rights reserved.</sub>
