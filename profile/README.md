@@ -62,7 +62,8 @@ module's README says which. Modules use the framework; the framework never depen
 
 | Release | Tools | Rachana | Lake | Elements | Math | API | AI | Platform engines | Drishti |
 |---|---|---|---|---|---|---|---|---|---|
-| **[i12](https://github.com/drishti-platform/drishti-platform/releases/tag/i12)** (2026-12-20) | 1.3.0 | 1.10.0 | 0.11.0 | 4.2.0 | 0.3.0 | 1.0.0 | 0.10.0 | 0.5.0 | `v2.9.11.i_12` |
+| **[i12.1](https://github.com/drishti-platform/drishti-platform/releases/tag/i12.1)** (2026-12-20) | 1.3.0 | 1.10.0 | 0.11.0 | 4.2.0 | 0.3.0 | 1.0.0 | 0.10.0 | 0.5.0 | `v2.9.11.i_12` |
+| [i12](https://github.com/drishti-platform/drishti-platform/releases/tag/i12) (2026-12-20) | 1.3.0 | 1.10.0 | 0.11.0 | 4.2.0 | 0.3.0 | 1.0.0 | 0.10.0 | 0.5.0 | `v2.9.11.i_12` |
 | [i11.3](https://github.com/drishti-platform/drishti-platform/releases/tag/i11.3) (2026-12-17) | 1.2.0 | 1.9.0 | 0.10.0 | 4.1.0 | 0.2.0 | 0.11.0 | 0.9.1 | 0.4.0 | `v2.9.11.i_11.3` |
 | [i11.2](https://github.com/drishti-platform/drishti-platform/releases/tag/i11.2) (2026-12-16) | 1.2.0 | 1.9.0 | 0.10.0 | 4.1.0 | 0.2.0 | 0.11.0 | 0.9.1 | 0.4.0 | `v2.9.11.i_11.2` |
 | [i11.1](https://github.com/drishti-platform/drishti-platform/releases/tag/i11.1) (2026-12-16) | 1.2.0 | 1.9.0 | 0.10.0 | 4.1.0 | 0.2.0 | 0.11.0 | 0.9.1 | 0.4.0 | `v2.9.11.i_11.1` |
@@ -73,9 +74,11 @@ module's README says which. Modules use the framework; the framework never depen
 Math joined the release train in i11. Before i10a the extension API was Drishti Engine, and AI and the platform engines were part of the
 framework. Every release, including the ones not shown here, is in the index repository's `COMPATIBILITY.md`.
 
-Applications on i12: **Drishti Banking 1.5.0** (requires Drishti Risk 0.5.0), **Drishti Rūpaka 0.12.0**, **Drishti Genomics 0.2.0**.
+Applications on i12.1: **Drishti Banking 1.5.1** (requires Drishti Risk 0.5.0), **Drishti Rūpaka 0.12.0**, **Drishti Genomics 0.2.0**.
 GenUI sample: **1.5.0**.
 
+- **i12.1:** Banking 1.5.1: the VaR and ES cards carry only their own Explain; What if, Playground, Scenario matrix and the workbook
+  sit once in the VaR toolbar. The two-week sprint plan from s13 is in the index repository's [ROADMAP.md](https://github.com/drishti-platform/drishti-platform/blob/main/ROADMAP.md).
 - **i12:** Java 25 only; hot memory for the VaR and exposure books in use; Parquet into and out of the lake; the Drishti API 1.0 with its
   Python SDK; Drishti Math 0.3.0. Known limitations are listed on the [i12 release page](https://github.com/drishti-platform/drishti-platform/releases/tag/i12).
 - **i11.3:** ISDA SIMM removed from the platform; Banking 1.4.0.
